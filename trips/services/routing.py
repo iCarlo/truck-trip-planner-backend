@@ -36,6 +36,7 @@ def geocode(address: str) -> tuple[float, float]:
     Returns (lon, lat) because ORS uses [lon, lat] ordering.
     """
     api_key = os.environ.get("ORS_API_KEY", "")
+    print(api_key)
     if api_key:
         try:
             return _geocode_ors(address, api_key)
